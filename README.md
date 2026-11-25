@@ -1,115 +1,96 @@
-# [Nombre de tu emprendimiento] · Sitio WordPress
+# Piedra Viva · Sitio WordPress
 
-> **Este README es tuyo.** Complétalo mientras construyes tu sitio y borra las instrucciones entre paréntesis. Las instrucciones del proyecto están en [`indicaciones/README.md`](indicaciones/README.md).
-
-- **Sitio en producción:** (URL de InfinityFree)
-- **Prototipo en Stitch:** (enlace)
-- **Repo del Parcial 02:** (enlace a `mi-emprendimiento`)
-- **Autor/a:** (nombre y sección)
+- **Sitio en producción:** https://piedraviva.freepage.cc/
+- **Prototipo en Stitch:** https://stitch.google.com/projects/9760726042297367018
+- **Repo del Parcial 02:** https://github.com/alejandradelgadoa21-rgb/mi-emprendimiento
+- **Autor/a:** Alejandra Delgado · Sección 1
 
 ## Contexto de la web
 
-(3 a 5 líneas: qué es tu emprendimiento, a quién le vende, qué problema resuelve el sitio y qué quieres que haga la persona cuando llega. Apóyate en tu proto-persona y tu brief del Parcial 02.)
+**Piedra Viva** es un emprendimiento dedicado a la instalación y pulido de baldosas, especializado en baldosas microvibradas y líneas reconocidas como Budnik, con terminaciones de alta durabilidad. El sitio está pensado para personas que buscan instalar o restaurar sus pisos y necesitan información clara sobre el servicio, ejemplos y consejos de cuidado antes de cotizar. Cuando alguien llega a la web, el objetivo es que conozca la propuesta técnica del servicio, resuelva dudas prácticas en el blog y solicite una cotización a través de la página de **Contacto**.
 
 ## Mi tema
 
-Marca una opción y borra la otra sección de instrucciones.
-
-- [ ] **Tema propio:** `(nombre del tema)`
-- [ ] **Tema descargado:** `(nombre del tema)` · (enlace a su ficha)
-
----
-
-## Instrucciones si uso un tema propio
-
-*(Borra esta sección si usas un tema descargado.)*
-
-Cómo instalar mi tema en un WordPress limpio:
-
-1. **Descarga el tema:** (de dónde se baja el `.zip`, por ejemplo la carpeta `proyecto/mi-tema/` comprimida o un *Release* de este repo).
-2. **Instálalo:** en WordPress, **Apariencia > Temas > Añadir nuevo > Subir tema**, elige el `.zip` y pulsa **Instalar ahora**.
-3. **Actívalo:** pulsa **Activar**.
-4. **Configura la portada:** **Ajustes > Lectura > Una página estática** y elige tu página de inicio.
-5. **Crea el menú:** **Apariencia > Menús**, con tus páginas, y asígnalo a «Menú principal».
-6. **Instala los plugins** que necesita (ver tabla de abajo).
-7. **Crea las páginas y entradas** (ver más abajo).
-
-Qué debe tener el servidor: (versión de WordPress y de PHP con que probaste tu tema).
+- [ ] **Tema propio:** *(no utilizado)*
+- [x] **Tema descargado:** `Twenty Twenty-Five` · https://wordpress.org/themes/twentytwentyfive/
 
 ---
 
 ## Instrucciones si uso un tema descargado
 
-*(Borra esta sección si usas un tema propio.)*
-
 ### Requisitos del tema
 
 | Dato | Mi tema |
 |---|---|
-| Nombre y enlace a la ficha | |
-| Gratis o de pago | |
-| Tipo (clásico o de bloques) | |
-| Versión de WordPress que requiere | |
-| Versión de PHP que requiere | |
-| Plugins que necesita (si alguno) | |
-| Licencia | |
+| Nombre y enlace a la ficha | [Twenty Twenty-Five](https://wordpress.org/themes/twentytwentyfive/) |
+| Gratis o de pago | Gratis (incluido por defecto en WordPress) |
+| Tipo (clásico o de bloques) | De bloques (Editor de sitios) |
+| Versión de WordPress que requiere | WordPress 6.7 o superior |
+| Versión de PHP que requiere | PHP 7.2 o superior |
+| Plugins que necesita (si alguno) | Ninguno obligatorio para funcionar |
+| Licencia | GNU General Public License (GPL) |
 
 ### Cómo llevar mi sitio de Local a producción
 
-Explica cómo exportas los datos de tu sitio en Local WP y los importas en producción (InfinityFree) con un plugin. Completa:
+*(Por completar según tu flujo real: confirma si trabajaste primero en Local WP o directamente en InfinityFree, y qué plugin de migración/respaldo instalaste.)*
 
-- **Plugin de migración que uso:** (nombre y enlace a su ficha). Gratis o de pago: (...). Límites que tiene: (por ejemplo, tamaño máximo de importación).
-- **Qué se exporta:** (entradas, páginas, imágenes, menús, configuración).
+- **Plugin de migración que uso:** (por confirmar: nombre y enlace a su ficha). Gratis o de pago: (...). Límites que tiene: (...).
+- **Qué se exporta:** entradas, páginas, imágenes, menús y configuración.
 
 Pasos:
 
-1. **En Local:** (cómo exportas, con el plugin).
-2. **En producción:** (instalas un WordPress limpio, instalas el mismo plugin y el mismo tema).
-3. **Importa:** (cómo cargas el archivo que exportaste).
+1. **En Local:** (por confirmar según método usado).
+2. **En producción:** instalar WordPress limpio, instalar el mismo plugin y activar el tema **Twenty Twenty-Five**.
+3. **Importa:** (por confirmar según el plugin elegido).
 4. **Revisa:** enlaces permanentes, menú, página de inicio, imágenes y formulario de contacto.
-5. **Problemas que tuve y cómo los resolví:** (...).
+5. **Problemas que tuve y cómo los resolví:** (por confirmar).
 
 ---
 
 ## Respaldo y reinstalación en otro servidor
 
-El objetivo de este proyecto es que puedas **respaldar tu sitio y reinstalarlo en cualquier servidor**. Explícalo para que otra persona pueda seguir tus pasos.
+El objetivo de este proyecto es poder **respaldar el sitio y reinstalarlo en cualquier servidor**.
 
 **Qué respaldar:**
 
-- Los archivos de WordPress (tema, plugins, imágenes subidas).
-- La base de datos (páginas, entradas, menús, configuración).
+- Los archivos de WordPress (tema, plugins e imágenes subidas en `wp-content/`).
+- La base de datos (páginas, entradas, menús y configuración).
 
-**Cómo respaldo mi sitio:** (plugin o método que usas, por ejemplo BackWPup o tu plugin de migración; dónde queda el archivo; cada cuánto lo haces).
+**Cómo respaldo mi sitio:** *(Por confirmar: plugin que usas, por ejemplo BackWPup o tu plugin de migración; dónde guardas el archivo y cada cuánto lo haces.)*
 
 **Cómo lo reinstalo en un servidor nuevo:**
 
-1. **Requisitos del servidor:** (versión de PHP, de MySQL y de WordPress; espacio necesario).
-2. **Instalar WordPress limpio:** (cómo).
-3. **Restaurar el respaldo:** (cómo lo cargas con tu plugin).
-4. **Ajustar:** (enlaces permanentes, URL del sitio, menú y página de inicio).
-5. **Probar:** (qué revisas para saber que quedó bien: sitio, imágenes, formulario de contacto con un mensaje de prueba).
+1. **Requisitos del servidor:** PHP 7.2 o superior (recomendado según versión activa de tus plugins), MySQL/MariaDB y WordPress 6.7 o superior *(por confirmar versiones exactas en tu hosting)*.
+2. **Instalar WordPress limpio:** (por confirmar cómo lo instalas en el nuevo servidor).
+3. **Restaurar el respaldo:** (por confirmar cómo lo cargas con tu plugin).
+4. **Ajustar:** enlaces permanentes, URL del sitio, menú y página de inicio.
+5. **Probar:** navegar por Inicio, Nosotros, Blog y Contacto, verificar que las imágenes carguen bien y enviar un mensaje de prueba en el formulario de contacto.
 
-**Problemas que tuve y cómo los resolví:** (...)
+**Problemas que tuve y cómo los resolví:** *(Por confirmar.)*
 
 ## Plugins instalados
 
+*(Tabla prellenada según `proyecto/decisiones.md`; falta confirmar si todos siguen activos hoy, sus versiones exactas y si agregaste un plugin de respaldo como BackWPup.)*
+
 | Plugin | Para qué lo uso | Gratis o de pago | Versión |
 |---|---|---|---|
-| (SEO) | | | |
-| (Contacto) | | | |
-| | | | |
-| | | | |
-| | | | |
+| [Yoast SEO](https://wordpress.org/plugins/wordpress-seo/) | Optimización SEO, legibilidad, títulos y metadescripciones | Gratis (con versión Premium de pago) | (por confirmar) |
+| [Contact Form 7](https://wordpress.org/plugins/contact-form-7/) | Creación del formulario de contacto y envío de cotizaciones por correo | Gratis | (por confirmar) |
+| [FooGallery](https://wordpress.org/plugins/foogallery/) | Galerías para mostrar fotografías de instalaciones y pulidos | Gratis (con versión Pro de pago) | (por confirmar) |
+| [Site Kit by Google](https://wordpress.org/plugins/google-site-kit/) | Conexión con Google Analytics y Search Console para revisar visitas | Gratis | (por confirmar) |
+| [Simple Social Media Share Buttons](https://wordpress.org/plugins/simple-social-buttons/) | Botones para compartir artículos y contenidos en redes sociales | Gratis (con versión Pro de pago) | (por confirmar) |
 
 ## Páginas y entradas
 
-- **Páginas:** (las 5 de la fase 1)
-- **Entradas del blog:** (títulos de tus 3 entradas)
+- **Páginas en producción:** Inicio, Nosotros, Blog y Contacto *(en la planificación inicial se consideraron 5 páginas incluyendo Preguntas frecuentes y Galería de trabajos, y en el checkpoint se consolidaron en estas 4 secciones)*.
+- **Entradas del blog:**
+  1. *¿Por qué elegir baldosas micro vibradas y Budnik para renovar tus pisos?*
+  2. *Pulido de baldosa: Cómo devolverle el brillo y proteger tus pisos antiguos*
+  3. *4 cuidados esenciales después de instalar o pulir tus baldosas*
 
 ## Cómo me organicé
 
-Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md) (si haces tema propio, está en `proyecto/documentacion/`). (Si cambiaste de rumbo, cuéntalo aquí en una o dos líneas.)
+Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md). Durante el avance del proyecto cambié de rumbo respecto a la planificación inicial: pasé de proyectar un tema propio (`Piedra Viva`) a utilizar el tema de bloques **Twenty Twenty-Five**, y reorganicé las páginas en 4 secciones claras (**Inicio**, **Nosotros**, **Blog** y **Contacto**) para lograr un diseño más limpio y funcional.
 
 ## Plan de continuidad y rendimiento
 
@@ -118,4 +99,4 @@ Mi plan y mi plan B están en [`decisiones.md`](proyecto/decisiones.md) (si hace
 
 ## Uso de IA
 
-- **(Herramienta):** para qué la usé y qué ajusté yo.
+- Uso de antigravity, gemini y chatgpt para mejora de ideas y busqueda de información. No utilice ia para el diseño del sitio.
