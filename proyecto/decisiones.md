@@ -13,8 +13,7 @@ Origen: Directorio oficial de WordPress.
 
 Enlace: https://wordpress.org/themes/twentytwentyfive/
 
-Versión publicada en WordPress.org: 1.5 (verificar que coincida con la instalada).
-
+Versión publicada en WordPress.org: 7.0.2
 Tipo: Tema de bloques.
 
 Precio: Gratuito.
