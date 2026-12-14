@@ -112,3 +112,147 @@ Para consolidar la identidad visual, navegabilidad y estructura comercial de **P
 
 ## 5. Decisión de continuidad del proyecto
 Se decide **continuar** con el desarrollo del sitio web de **Piedra Viva** sobre WordPress. La plataforma permite administrar fácilmente el portafolio de trabajos, publicar nuevos consejos de mantenimiento en el blog para atraer clientes por búsqueda orgánica y centralizar las solicitudes de presupuesto a través de la sección **Contacto**, ofreciendo una solución escalable y autoadministrable para el crecimiento del emprendimiento.
+# REGISTRO DE PROMPTS UTILIZADOS EN EL DESARROLLO DEL SITIO WEB
+## Proyecto: Piedra Viva
+
+### 1. Prompt general: creación del sitio web
+
+Diseña y desarrolla un sitio web profesional para una empresa llamada Piedra Viva, dedicada a la comercialización, distribución e instalación de baldosas de alto tráfico y productos de la marca Budnik.
+
+El sitio debe transmitir profesionalismo, confianza, calidad y experiencia en el rubro de la construcción y revestimientos.
+
+Crear una página web moderna, atractiva, intuitiva y adaptable a dispositivos móviles, con una estructura clara y navegación sencilla.
+
+### 2. Prompt de diseño visual
+
+Desarrolla una identidad visual para el sitio web Piedra Viva utilizando una estética moderna y elegante.
+
+Utiliza:
+- Colores tierra, beige, crema, verde oliva y terracota.
+- Tipografías Merriweather y Arimo.
+- Diseño limpio y profesional.
+- Fotografías de baldosas, revestimientos, instalaciones y proyectos terminados.
+- Secciones visualmente organizadas.
+- Botones destacados para facilitar la navegación y el contacto.
+
+El diseño debe ser responsive, adaptándose a computadores, tablets y teléfonos móviles.
+
+### 3. Prompt para página de inicio
+
+Crea la página de inicio de Piedra Viva, incluyendo:
+
+- Presentación de la empresa.
+- Imagen principal representativa del rubro.
+- Descripción de los productos y servicios.
+- Presentación de la especialización en baldosas de alto tráfico.
+- Acceso al catálogo Budnik.
+- Acceso a la galería de proyectos.
+- Botones de contacto y cotización.
+
+La página debe captar la atención del visitante y transmitir confianza.
+
+### 4. Prompt para página de servicios
+
+Desarrolla una página que presente los servicios de Piedra Viva.
+
+Incluir:
+- Instalación de baldosas.
+- Pulido de superficies.
+- Vitrificado.
+- Despacho y distribución.
+- Asesoría para proyectos.
+
+Cada servicio debe tener una descripción clara, imágenes representativas y botones para solicitar información o cotizar.
+
+### 5. Prompt para catálogo Budnik
+
+Diseña una página de catálogo de productos relacionados con la marca Budnik.
+
+Presenta los productos de manera ordenada y visual, destacando sus características, aplicaciones y beneficios.
+
+Utiliza imágenes, descripciones y botones de consulta para facilitar la comunicación con potenciales clientes.
+
+### 6. Prompt para galería de proyectos
+
+Crea una galería visual de proyectos ejecutados por Piedra Viva.
+
+Incluir fotografías de trabajos realizados, superficies instaladas y resultados finales.
+
+Agregar categorías o filtros para organizar los proyectos y botones que permitan solicitar información o cotizar trabajos similares.
+
+### 7. Prompt para página de blog
+
+Desarrolla una sección de blog para Piedra Viva con contenido relacionado con:
+
+- Mantención de baldosas.
+- Consejos de limpieza.
+- Cuidados de superficies.
+- Información sobre revestimientos.
+- Recomendaciones para proyectos de construcción.
+
+El diseño debe facilitar la lectura y mantener la identidad visual del sitio.
+
+### 8. Prompt para página de contacto
+
+Diseña una página de contacto que permita a los visitantes comunicarse fácilmente con Piedra Viva.
+
+Incluir:
+- Formulario de contacto o cotización.
+- Nombre del cliente.
+- Correo electrónico.
+- Número de teléfono.
+- Descripción del proyecto o consulta.
+- Botón de envío.
+- Acceso directo a WhatsApp.
+
+### 9. Prompt para funcionalidades
+
+Revisa el código HTML y CSS del sitio web y asegúrate de que todos los botones y elementos interactivos tengan una función.
+
+Implementar:
+- Navegación entre páginas.
+- Botones de contacto.
+- Enlaces al catálogo.
+- Acceso a WhatsApp.
+- Botones para solicitar cotizaciones.
+- Filtros de la galería cuando corresponda.
+- Enlaces del menú y pie de página.
+
+Evitar botones sin funcionamiento y verificar que los enlaces dirijan a sus destinos correspondientes.
+
+### 10. Prompt para adaptación a WordPress
+
+Adapta el desarrollo del sitio web Piedra Viva para su implementación en WordPress.
+
+Separar los contenidos por páginas independientes y organizar los códigos HTML y CSS para facilitar su incorporación en el administrador de WordPress.
+
+Considerar la compatibilidad con el tema activo, el diseño responsive y la correcta visualización de los elementos.
+
+### 11. Prompt para optimización y rendimiento
+
+Analiza el sitio web Piedra Viva y propone mejoras para optimizar su rendimiento.
+
+Considerar:
+- Velocidad de carga.
+- Optimización de imágenes.
+- Adaptación a dispositivos móviles.
+- Estructura HTML.
+- Accesibilidad.
+- SEO básico.
+- Experiencia de usuario.
+
+Utilizar herramientas como Google PageSpeed Insights para evaluar el rendimiento del sitio.
+
+### 12. Prompt para revisión final
+
+Realiza una revisión general del sitio web Piedra Viva para comprobar que todas las páginas estén correctamente organizadas, que los enlaces y botones funcionen y que exista coherencia visual entre las distintas secciones.
+
+Verificar la visualización en computadores y dispositivos móviles, revisar los contenidos y detectar posibles errores antes de la presentación final del proyecto.
+
+---
+
+## Resultado esperado
+
+Obtener un sitio web corporativo para Piedra Viva, con identidad visual propia, navegación intuitiva, información organizada por secciones, catálogo de productos, galería de proyectos, servicios y canales de contacto.
+
+El proyecto se implementó utilizando WordPress, HTML y CSS, con apoyo de herramientas de inteligencia artificial durante el proceso de diseño, generación de código, revisión y optimización.
