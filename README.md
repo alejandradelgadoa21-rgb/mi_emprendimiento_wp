@@ -32,7 +32,25 @@
 
 ### Cómo llevar mi sitio de Local a producción
 
-*(Por completar según tu flujo real: confirma si trabajaste primero en Local WP o directamente en InfinityFree, y qué plugin de migración/respaldo instalaste.)*
+## Proceso de creación y publicación del sitio
+
+El sitio web Piedra Viva fue creado directamente en WordPress, utilizando el servicio de alojamiento InfinityFree.
+
+**Dirección de producción:** https://piedraviva.gt.tc/
+
+**Proceso realizado:**
+
+1. Se creó el alojamiento web en InfinityFree.
+2. Se instaló WordPress directamente en el servidor.
+3. Se seleccionó el tema Twenty Twenty-Five.
+4. Se crearon las páginas Inicio, Nosotros, Blog y Contacto.
+5. Se incorporaron los contenidos, imágenes y elementos visuales del emprendimiento.
+6. Se configuraron los enlaces de navegación y los botones del sitio.
+7. Se publicó el sitio para que pudiera ser visitado desde internet.
+
+**Proceso de migración:** No se realizó una migración desde Local WP, porque el sitio se construyó directamente en el servidor de producción.
+
+**Próximas acciones:** Realizar una copia de seguridad, verificar el funcionamiento del sitio, revisar su visualización en dispositivos móviles y ejecutar pruebas de rendimiento con Lighthouse.
 
 - **Plugin de migración que uso:** (por confirmar: nombre y enlace a su ficha). Gratis o de pago: (...). Límites que tiene: (...).
 - **Qué se exporta:** entradas, páginas, imágenes, menús y configuración.
