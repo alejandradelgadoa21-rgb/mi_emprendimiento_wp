@@ -1,7 +1,35 @@
 # Decisiones de mi sitio
 
 **Emprendimiento:** (Piedra viva)
-**Fecha:** (04/10/2026) · **Última corrección:** (08/11/2026)
+**Fecha:** (04/10/2026) 
+
+MI TEMA (DESTACADO)
+
+Camino seleccionado: CAMINO 1 – Tema descargado de WordPress.
+
+Nombre: Twenty Twenty-Five.
+
+Origen: Directorio oficial de WordPress.
+
+Enlace: https://wordpress.org/themes/twentytwentyfive/
+
+Versión publicada en WordPress.org: 1.5 (verificar que coincida con la instalada).
+
+Tipo: Tema de bloques.
+
+Precio: Gratuito.
+
+Licencia: GNU General Public License (GPL).
+
+Compatibilidad: Requisitos mínimos: WordPress 6.7 y PHP 7.2.
+
+Probado hasta: Pendiente de verificar la versión de WordPress instalada.
+
+Justificación:
+
+Elegí Twenty Twenty-Five porque es un tema flexible que permite construir páginas de servicios, mostrar fotografías y publicar artículos. Se adapta a las necesidades de Piedra Viva, ya que permite destacar los trabajos de instalación y pulido de baldosas, facilitar la navegación y ofrecer una experiencia clara en dispositivos móviles.
+
+Cambio de decisión: En diciembre de 2026 se reemplazó la planificación inicial de un tema propio por Twenty Twenty-Five, para trabajar sobre un tema oficial de WordPress.
 
 ## 1. Plugins
 
