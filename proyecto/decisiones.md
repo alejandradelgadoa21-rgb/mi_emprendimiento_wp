@@ -1,7 +1,7 @@
 # Decisiones de mi sitio
 
-**Emprendimiento:** (Piedra viva)
-**Fecha:** (04/10/2026) · **Última corrección:** (08/11/2026)
+**Emprendimiento:** Piedra Viva
+**Fecha:** 04/10/2026 · **Última corrección:** 14/12/2026
 
 ## 1. Plugins
 
@@ -33,9 +33,9 @@ Tienda, catálogo de productos, fichas de productos, filtros, carrito de compras
 
 **Nombre del tema:** Piedra Viva.
 
-**Tipo de tema:** Custom (tema propio).
+**Tipo de tema:** Custom (diseño y tema propio).
 
-**Justificación:** Utilizaré un tema propio basado en la estructura entregada en el repositorio del curso, adaptándolo a la identidad visual de Piedra Viva mediante HTML y CSS. Esto permitirá personalizar el diseño y mantener una imagen coherente con el emprendimiento.
+**Justificación:** Utilizar un diseño propio creado en **Google Stitch** y adaptado a WordPress para representar fielmente la identidad visual de Piedra Viva y mantener una imagen coherente con el emprendimiento.
 
 ### Carta Gantt
 
@@ -60,28 +60,31 @@ Tienda, catálogo de productos, fichas de productos, filtros, carrito de compras
 
 ---
 
+## 5. Datos del sitio publicado (estado final)
+
+* **URL pública definitiva:** https://piedraviva.gt.tc/ *(en una etapa previa se probó en `https://piedraviva.freepage.cc/`)*
+* **Prototipo y diseño propio en Google Stitch:** https://stitch.google.com/projects/9760726042297367018
+* **Diseño / tema definitivo:** **Diseño propio de Piedra Viva creado en Google Stitch** (no se utilizó **Twenty Twenty-Five** como tema definitivo; únicamente se evaluó en pruebas intermedias antes de consolidar el diseño propio).
+
 ---
 
-## 3. Datos del sitio publicado
-* **URL pública:** https://piedraviva.freepage.cc/
-* **Tema utilizado:** Twenty Twenty-Five
+## 6. Cambios realizados y consolidación respecto a entregas anteriores
 
----
+Para alinear el sitio publicado en WordPress con la identidad comercial real de **Piedra Viva**, se consolidaron los siguientes cambios:
 
-## 4. Mejoras y cambios realizados respecto a la entrega anterior
-Para consolidar la identidad visual, navegabilidad y estructura comercial de **Piedra Viva**, se implementaron los siguientes ajustes en WordPress:
-
-1. **Cambio de tema y diseño editorial:** Se migró al tema **Twenty Twenty-Five**, logrando una presentación más limpia, legible y minimalista para destacar tanto los servicios como las publicaciones del blog.
-2. **Reestructuración de páginas principales:** Se organizó el sitio en cuatro secciones públicas claras y funcionales (**Inicio**, **Nosotros**, **Blog** y **Contacto**), eliminando borradores de prueba y textos predeterminados en inglés de la plantilla.
-3. **Optimización de textos y llamados a la acción:**
-   * En **Inicio**, se redactó una propuesta directa enfocada en la *instalación y pulido de baldosas con terminaciones de alta durabilidad*, enlazando el llamado a la acción principal hacia la página **Contacto** (`piedraviva.freepage.cc/contacto/`).
+1. **Adopción definitiva del diseño propio de Google Stitch:** Aunque en pruebas intermedias se evaluó el tema **Twenty Twenty-Five**, finalmente se descartó como tema definitivo y se trabajó directamente con el **diseño propio creado en Google Stitch**, logrando reflejar la identidad visual, tipografía, insignias de confianza (*Distribuidor Oficial Budnik* y *Trabajos Garantizados*) y estructura comercial propia de la marca.
+2. **Actualización de dominio en InfinityFree:** El sitio en producción quedó publicado en `https://piedraviva.gt.tc/`.
+3. **Estructura de páginas públicas:** Se organizó el sitio en cuatro secciones públicas claras (**Inicio**, **Nosotros**, **Blog** y **Contacto**), dejando páginas como tienda, catálogo interactivo, filtros, carrito, agendamiento de obras y solicitud de muestras documentadas para la Etapa 2 en [`plan-de-continuidad.md`](plan-de-continuidad.md).
+4. **Optimización de textos y llamados a la acción:**
+   * En **Inicio**, se implementó el titular *"Pisos impecables que transforman tus espacios"* enfocado en la *instalación profesional, vitrificado y pulido de baldosas de alto impacto y distribución oficial Budnik*, con transparencia total en presupuestos técnicos y el botón de llamado a la acción **Cotizar Ahora** dirigido a **Contacto** (`https://piedraviva.gt.tc/contacto/`).
    * En **Nosotros**, se detallaron los diferenciales técnicos del servicio, destacando la experiencia en obra y el trabajo especializado con baldosas microvibradas y líneas reconocidas como **Budnik**.
-4. **Implementación y poblamiento del Blog:** Se configuró la página **Blog** como vitrina dinámica de publicaciones y se redactaron e ilustraron **3 entradas informativas** con sus respectivas imágenes destacadas:
+5. **Implementación y poblamiento del Blog:** Se configuró la página **Blog** como vitrina dinámica de publicaciones y se redactaron e ilustraron **3 entradas informativas** con sus respectivas imágenes destacadas:
    * *¿Por qué elegir baldosas micro vibradas y Budnik para renovar tus pisos?*
    * *Pulido de baldosa: Cómo devolverle el brillo y proteger tus pisos antiguos*
    * *4 cuidados esenciales después de instalar o pulir tus baldosas*
 
 ---
 
-## 5. Decisión de continuidad del proyecto
-Se decide **continuar** con el desarrollo del sitio web de **Piedra Viva** sobre WordPress. La plataforma permite administrar fácilmente el portafolio de trabajos, publicar nuevos consejos de mantenimiento en el blog para atraer clientes por búsqueda orgánica y centralizar las solicitudes de presupuesto a través de la sección **Contacto**, ofreciendo una solución escalable y autoadministrable para el crecimiento del emprendimiento.
+## 7. Decisión de continuidad del proyecto
+
+Se decide **continuar** con el desarrollo del sitio web de **Piedra Viva** sobre WordPress. La plataforma permite mantener el diseño propio de la marca, publicar nuevos consejos de mantenimiento en el blog para atraer clientes por búsqueda orgánica y centralizar las solicitudes de presupuesto en **Contacto**, proyectando el crecimiento hacia catálogo, agendamiento y venta online según lo detallado en [`plan-de-continuidad.md`](plan-de-continuidad.md) y el análisis de rendimiento en [`lighthouse.md`](lighthouse.md).
