@@ -1,6 +1,6 @@
 # Piedra Viva · Sitio WordPress
 
-- **Sitio en producción:** https://piedraviva.freepage.cc/
+* Sitio en producción: https://piedraviva.gt.tc/
 - **Prototipo en Stitch:** https://stitch.google.com/projects/9760726042297367018
 - **Repo del Parcial 02:** https://github.com/alejandradelgadoa21-rgb/mi-emprendimiento
 - **Autor/a:** Alejandra Delgado · Sección 1
