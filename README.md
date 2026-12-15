@@ -31,14 +31,16 @@ Para validar la portabilidad del proyecto fuera del hosting gratuito, se realiz�
 ### Capturas de evidencia del funcionamiento local
 
 #### 1. Configuración del servidor en LocalWP (Apache)
-![Entorno LocalWP con Apache](evidencias/01-entorno-localwp.png)
+![Entorno LocalWP](proyecto/evidencias/01-entorno-localwp.png)
 
-#### 2. Página de Inicio (`piedraviva-local.local`)
-![Portada Piedra Viva](evidencias/02-portada-local.png)
+#### 2. Página de Inicio ('piedraviva-local.local')
+![Portada Piedra Viva](proyecto/evidencias/02-portada-local.png)
 
-#### 3. Página de Contacto (`piedraviva-local.local/contacto/`)
-![Contacto Piedra Viva](evidencias/03-contacto-local.png)
+#### 3. Página de Contacto ('piedraviva-local.local/contacto/')
+![Contacto Piedra Viva](proyecto/evidencias/03-contacto-local.png)
 
+#### 4. Sitio en Producción ('https://piedraviva.gt.tc/')
+![Sitio en Producción](proyecto/evidencias/04-produccion.png)
 ---
 
 ## Instrucciones si uso un tema propio
