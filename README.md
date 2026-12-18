@@ -114,7 +114,7 @@ El objetivo de este proyecto es poder **respaldar el sitio y reinstalarlo en cua
   2. **Servicios (`/servicios/`)**: Detalle técnico de instalación profesional, pulido diamantado y vitrificado de pisos.
   3. **Catálogo (`/catalogo/`)**: Muestrario de baldosas microvibradas y línea oficial Budnik.
   4. **Galería (`/galeria/`)**: Registro visual de proyectos terminados y acabados espejo.
-  5. **Contacto (`/contacto/`)**: Canales directos (WhatsApp/Teléfono `+56 9 `, correo `contacto@piedraviva.gt.tc`, horario de atención) y solicitud de evaluación en obra.
+  5. **Contacto (`/contacto/`)**: Canales directos (WhatsApp/Teléfono, correo `contacto@piedraviva.gt.tc`, horario de atención) y solicitud de evaluación en obra.
 
 ## Cómo me organicé
 
@@ -128,4 +128,4 @@ Mi planificación inicial, carta Gantt y plan B están documentados en [`decisio
 ## Uso de IA
 
 - **Antigravity, Gemini y ChatGPT:** utilizados como apoyo para mejorar ideas, depurar la migración local en LocalWP, estructurar la documentación técnica y redactar bloques de contenido. El diseño visual del sitio fue creado directamente en **Google Stitch**.
--
+
